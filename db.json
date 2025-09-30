@@ -1,0 +1,76 @@
+{
+  "profesores": [
+    {
+      "nombre": "Sebastian",
+      "apellido": "Obando",
+      "materias": [
+        {
+          "nombre": "FullStack"
+        },
+        {
+          "nombre": "Analisis de datos"
+        }
+      ],
+      "id": "555f"
+    },
+    {
+      "id": "f376"
+    },
+    {
+      "id": "36af",
+      "nombre": "juan",
+      "apellido": "muños",
+      "materias": [
+        {
+          "nombre": "FullStack"
+        },
+        {
+          "nombre": "Analisis de datos"
+        }
+      ]
+    },
+    {
+      "id": "7bb6",
+      "nombre": "carlota",
+      "apellido": "casona",
+      "materias": [
+        {
+          "nombre": "FullStack"
+        },
+        {
+          "nombre": "Analisis de datos"
+        }
+      ]
+    }
+  ],
+  "alumnos": [
+    {
+      "nombre": "Carlos",
+      "apellido": "Soto",
+      "promedio": 5,
+      "id": "3cf3"
+    },
+    {
+      "nombre": "Carla",
+      "apellido": "Sota",
+      "promedio": 4.5,
+      "id": "8803"
+    },
+    {
+      "nombre": "Carlota",
+      "apellido": "Sotata",
+      "promedio": 4.8,
+      "id": "0408"
+    }
+  ],
+  "cursos": [
+    {
+      "nombre": "FullStack",
+      "id": "18b6"
+    },
+    {
+      "nombre": "Analisis de datos",
+      "id": "c2ba"
+    }
+  ]
+}
